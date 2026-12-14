@@ -28,3 +28,18 @@ To become a skilled SOC Analyst capable of detecting, investigating, and respond
 
 ## Disclaimer
 All practical activities are performed in authorized lab environments.
+
+
+## Completed Projects
+
+### 01. Windows Authentication Investigation
+- Tool: Wazuh SIEM
+- Skills: Log Analysis, Alert Triage, Event Correlation
+- [View Investigation Report](Wazuh-SIEM-Labs/01-Windows-Authentication-Investigation/README.md)
+
+## HTB Academy Learning Progress
+
+- [x] Section 01: Incident Handling
+- [ ] Section 02: Cyber Kill Chain & MITRE ATT&CK
+
+[View Incident Handling Notes](HTB-Academy/01-Incident-Handling/README.md)
