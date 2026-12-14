@@ -53,3 +53,7 @@ Incident handling helps organizations minimize security damage and restore norma
 ## Learning Status
 - Theory: Studying
 - Practical Lab: Pending
+
+## Bangla Revision Notes
+
+[View Bangla Study Notes (PDF)](01-Incident-Handling-Bangla-Notes.pdf)
