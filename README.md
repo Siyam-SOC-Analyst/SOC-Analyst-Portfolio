@@ -1,2 +1,30 @@
 # SOC-Analyst-Portfolio
 My SOC Analyst learning journey, security investigations, SIEM labs and incident response projects.
+
+
+## About Me
+I am an aspiring SOC Analyst passionate about cybersecurity, defensive security, and digital forensics.
+
+## Currently Learning
+- HTB Academy SOC Analyst Path
+- Incident Response
+- SIEM and Log Analysis
+- Threat Detection
+- Digital Forensics
+
+## Tools and Technologies
+- Wazuh
+- Windows Event Viewer
+- Linux
+- Wireshark
+
+## Projects
+- [Incident Handling Notes](HTB-Academy/01-Incident-Handling/README.md)
+- Wazuh Security Monitoring (In Progress)
+- Windows Event Log Analysis (Planned)
+
+## Career Objective
+To become a skilled SOC Analyst capable of detecting, investigating, and responding to cybersecurity threats.
+
+## Disclaimer
+All practical activities are performed in authorized lab environments.
