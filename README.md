@@ -17,6 +17,7 @@ I am an aspiring SOC Analyst passionate about cybersecurity, defensive security,
 - Windows Event Viewer
 - Linux
 - Wireshark
+- Rsyslog
 
 ## Projects
 - [Incident Handling Notes](HTB-Academy/01-Incident-Handling/README.md)
@@ -36,6 +37,12 @@ All practical activities are performed in authorized lab environments.
 - Tool: Wazuh SIEM
 - Skills: Log Analysis, Alert Triage, Event Correlation
 - [View Investigation Report](Wazuh-SIEM-Labs/01-Windows-Authentication-Investigation/README.md)
+
+- ### 02. Centralized Log Collection Using Rsyslog
+- Tool: Rsyslog, Ubuntu
+- Skills: Centralized Log Management, Linux Administration, TCP Log Forwarding
+- Status: Completed
+- [View Project & Documentation](Rsyslog-Log-Management-Labs/01-Centralized-Log-Collection/)
 
 ## HTB Academy Learning Progress
 
